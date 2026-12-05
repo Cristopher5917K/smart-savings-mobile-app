@@ -1,0 +1,10 @@
+{
+  "description": "Manage personal finances effortlessly with Smart Savings, designed for users seeking to track income, expenses, and savings goals intelligently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
